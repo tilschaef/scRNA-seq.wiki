@@ -1,2 +1,2 @@
 - List with mtRNA gene identifiers (specific for your assembly)
-- Two-col barcode tabel for plate-based method
+- Two-col barcode tabel for plate-based methods
